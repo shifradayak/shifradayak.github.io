@@ -1,10 +1,15 @@
+body {
+  background-color: #e5e0d8;
+}
+
 /* Styling for header */
 h1 {
-  font-family: 'Inter', sans-serif;
-  font-weight: 900;
   text-align: center;
-  color: #397754;
-  font-size: 3.3rem;
+  color: #b4a64b;
+  font-family: "Staatliches", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
 }
 
 /* Styling for navbar */
@@ -13,7 +18,6 @@ h1 {
   font-family: 'Inter', sans-serif;
   font-size: 1.3rem;
   font-weight: bolder;
-  color: #775439;
   padding-top: 9px;
   padding-bottom: 9px;
   width: 25%;
@@ -31,15 +35,16 @@ hr {
 #contact {
   width: 30%;
   text-align: left;
+  margin-bottom:40px;
 }
 
 .bi {
-  color: black;
+  color: #b4a64b;
   font-size: 1.9rem;
 }
 
 .bi:hover {
-  color: #775439;
+  color: #98a8d9;
 }
 
 /* Headshot */
@@ -67,37 +72,46 @@ hr {
 p {
   font-family: 'Inter', sans-serif;
   font-size: 1.1rem;
-  font-weight: 300;
+  font-weight: 400;
   text-align: left;
-  color: black;
+  color: #464719;
 }
-
-/* Styling for clips page text*/
 
 
 /* Sets style for links */
 a {
-  color: black;
+  color: #591e2a;
   text-decoration: none;
+  font-weight: 400;
 }
 
 a:hover {
-  color: #397754;
+  color: #98a8d9;
 }
 
 #navlink {
-  color: #775439;
+  color: #591e2a;
+  font-weight: bolder;
 }
 
 #navlink:hover {
-    color: #397754;
+    color: #98a8d9;
 }
 
 #headerlink {
-    color: #397754;
+    color: #b4a64b;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
 }
 
 /* Resume and clips section styling */
+#workintro {
+  font-family: 'Inter', sans-serif;
+  font-weight: bold;
+  font-style: italic;
+}
 
 #resume {
   width: 80%;
@@ -108,7 +122,7 @@ a:hover {
   font-family: 'Inter', sans-serif;
   font-size: 1.6rem;
   font-weight: 850;
-  color: #775439;
+  color: #591e2a;
 }
 
 
@@ -117,7 +131,7 @@ a:hover {
   font-size: 1.5rem;
   font-weight: 800;
   text-align: left;
-  color: #397754;
+  color: #591e2a;
 }
 
 .role {
@@ -125,16 +139,16 @@ a:hover {
   font-size: 1.3rem;
   font-weight: 500;
   text-align: left;
-  color: #775439;
+  color: #b4a64b;
 }
 
 .responsibilities {
   font-family: 'Inter', sans-serif;
   font-size: 1.1rem;
-  font-weight: 300;
+  font-weight: 400;
   text-align: left;
   line-height: 150%;
-  color: black;
+  color: #464719;
 }
 
 #clips {
